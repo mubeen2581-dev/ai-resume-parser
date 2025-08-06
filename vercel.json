@@ -1,0 +1,21 @@
+{
+  "name": "resume-parsing-skill-mapping",
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "env": {
+    "OPENAI_API_KEY": "@openai-api-key"
+  },
+  "functions": {
+    "pages/api/parse-resume.js": {
+      "maxDuration": 30
+    },
+    "pages/api/generate-recommendations.js": {
+      "maxDuration": 20
+    }
+  }
+}
